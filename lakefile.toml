@@ -1,4 +1,4 @@
-name = "hilbert-l1-lipschitz-extension"
+name = "L1Extension"
 version = "1.0.0"
 defaultTargets = ["L1Extension", "Solution"]
 
