@@ -3,6 +3,7 @@ title: "A Direct Excursion-Martingale Proof of Ball's Hilbert-to-l1 Lipschitz Ex
 message: "If you use this Lean 4 formalization or preprint, please cite it as below."
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.24815209"
 date-released: "2026-12-04"
 license: CC-BY-4.0
 repository-code: "https://github.com/h1neolzr7f/hilbert-l1-lipschitz-extension-lean"

@@ -2,6 +2,7 @@
 
 [![Lean 4.34.1](https://img.shields.io/badge/Lean-4.34.1-blue.svg)](https://lean-lang.org/)
 [![Dual-Kernel Verified](https://img.shields.io/badge/Dual--Kernel-Lean%204%20%2B%20nanoda__bin-brightgreen.svg)](#dual-kernel-verification)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815209.svg)](https://doi.org/10.5281/zenodo.24815209)
 [![License: CC-BY-4.0](https://img.shields.io/badge/License-CC--BY--4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A complete, self-contained, **dual-kernel verified** Lean 4.34.1 + Mathlib proof of **Keith Ball's (1992) Hilbert-to-$\ell_1$ Lipschitz extension problem** with explicit universal constants **$K_{\mathbb{R}} = 9\sqrt{2} \approx 12.73$** and **$K_{\mathbb{C}} = 18$**, together with a reusable Mathlib-grade cut-decomposition framework (`HasCutDecomp E`) establishing sharp non-reversible **metric Markov cotype 2** for continuous Lebesgue spaces $L_1(\Omega, \mu; \mathbb{R})$ ($C^2 = 1944$) and $L_1(\Omega, \mu; \mathbb{C})$ ($C^2 = 3888$) over **arbitrary measure spaces**.
